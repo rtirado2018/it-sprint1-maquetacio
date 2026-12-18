@@ -1,78 +1,79 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Frontend Practice</title>
-    <link rel="stylesheet" href="styles.css">
-  </head>
-  <body>
-    <header>
-      <nav><!--FLEXBOX-->
-        <p>Home</p>
-        <p>Profile</p>
-        <p>Contact</p>
-      </nav>
-      <h1>A brand and product designer working with clients globally</h1>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Frontend Practice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+  <header>
+    <nav><!--FLEXBOX-->
+      <p>Home</p>
+      <p>Profile</p>
+      <p>Contact</p>
+    </nav>
+    <h1>A brand and product designer working with clients globally</h1>
   </header>
   <main>
-      <section class="tagBar"><!--FLEXBOX-->
-        <p>Expertise</p>
-        <p>Branding</p>
-        <p>Product</p>
-        <p>Design Systems</p>
-      </section>
-      <section class="gallery"><!--GRID LAYOUT-->
-        <img src="" alt="">
-        <img src="" alt="">
-        <img src="" alt="">
-        <img src="" alt="">
-        <img src="" alt="">
-        <img src="" alt="">
-        <img src="" alt="">
-        <img src="" alt="">
-      </section>
-      <section class="form">
-        <h2>Let's work together. Get in touch</h2>
-          <form>
-            <fieldset>
-              <legend>Personal details</legend>
+    <section class="tagBar"><!--FLEXBOX-->
+      <p>Expertise</p>
+      <p>Branding</p>
+      <p>Product</p>
+      <p>Design Systems</p>
+    </section>
 
-              <label for="firstName">First name:</label>
-              <input type="text" id="fisrtName" placeholder="your first name">
+    <section class="gallery"><!--GRID LAYOUT-->
+      <img src="img/pexels-alexandros-chatzidimos-2033032-3652805.jpg" alt="">
+      <img src="img/pexels-brotmanphotography-32026049.jpg" alt="">
+      <img src="img/pexels-emre-ozyemisci-2152378704-32329691.jpg" alt="">
+      <img src="img/pexels-erwin-bosman-118283-41490901.jpg" alt="">
+      <img src="img/pexels-mahmoud-yahyaoui-24843368.jpg" alt="">
+      <img src="img/pexels-singlar-zsuzsa-413077990-20548749.jpg" alt="">
 
-              <label for="lastName">Last name:</label>
-              <input type="text" id="lastName" placeholder="your last name">
 
-              <label for="age">Age:</label>
-              <input type="number" id="age" placeholder="your age">
+    </section>
+    <section>
+      <h2>Let's work together. <span class="grey">Get in touch</span></h2>
+      <form>
+        <fieldset>
+          <legend>Personal details</legend>
 
-              <label for="email">eMail:</label>
-              <input type="email" id="email" placeholder="your fisrt email">
+          <label for="firstName">First name:</label>
+          <input type="text" id="fisrtName" placeholder="your first name">
 
-              <legend>Gender:</legend>
-              <input type="radio" name="gender" value="male">
-              <label>Male</label>
+          <label for="lastName">Last name:</label>
+          <input type="text" id="lastName" placeholder="your last name">
 
-              <input type="radio" name="gender" value="female">
-              <label>Female</label>
+          <label for="age">Age:</label>
+          <input type="number" id="age" placeholder="your age">
 
-              <input type="radio" name="gender" value="nonBinary">
-              <label>Non-binary</label>
-              
+          <label for="email">eMail:</label>
+          <input type="email" id="email" placeholder="email@gmail.com">
 
-            </fieldset>
+          <button>Submit</button>
 
-          </form>
-      </section>
+        </fieldset>
+
+      </form>
+    </section>
   </main>
   <footer><!--FLEXBOX-->
     <p>trademark</p>
-    <nav>
+    <div id="links">
+      <!--Lo he puesto como div ya que como nav me pillaba el estilo del nav principal. Procuro evitar los divs y hacer el contenido más semántico por lograr una correcta accesibilidad-->
       <p>Twiter</p>
       <p>Linkedin</p>
       <p>Mail</p>
-    </nav>
+    </div>
   </footer>
-  </body>
+</body>
+
 </html>
