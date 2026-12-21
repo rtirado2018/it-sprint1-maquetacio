@@ -86,13 +86,13 @@ fieldset{
 
 legend{
     font-size: 22px;
-    color: #7f7f7f;
+    color: #353535;
     margin-bottom: 2em;
 }
 
 label{
     font-size: 18px;
-    color: #7f7f7f;
+    color: #353535;
     margin-bottom: 1em;
 }
 
@@ -104,11 +104,15 @@ input{
     margin-bottom: 2em;
 }
 
+input:focus{
+    background-color: rgb(220, 247, 255);
+}
+
 button{
     width:30%;
     border:none;
     padding:1em 2em;
-    background-color: #7f7f7f;
+    background-color: #353535;
     color:#fff;
     border-radius: 8px;
     align-self: center;
