@@ -45,8 +45,6 @@ h1{
     text-align: center;
 }
 
-
-
 .gallery{
     display: grid;
     grid-template-columns: 1fr;
@@ -137,4 +135,67 @@ footer{
     justify-content: space-between;
     gap:6em;
 
+}
+
+@media(min-width:800px){
+    body{
+        margin: 0 auto;
+    }
+
+    header{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav{
+        flex-direction: row;
+        width: 300px;
+        align-self: center;
+        padding:4px;
+        margin: 1em auto;
+        border-radius: 30px;
+    }
+
+    nav p{
+        padding: 1em 1em;
+        margin:1px;
+    }
+
+    h1{
+        padding: 10px 10em;
+        font-size: 64px;
+    }
+
+    .tagBar{
+        padding:  5px 45em;
+        margin-bottom: 10em;
+    }
+
+    .gallery{
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+        padding: 0.5em 20em;
+    }
+
+    h2{
+        font-size:clamp(36px,48px,50px);
+        padding: 2em 15em;
+    }
+
+
+    form{
+        width:60%;
+        margin:0 auto;
+    }
+
+    legend, label , input , button{
+        align-self: center;
+    }
+
+    footer{
+        margin-top: 10em;
+        flex-direction: row;
+        justify-content: space-around;
+    }
 }
